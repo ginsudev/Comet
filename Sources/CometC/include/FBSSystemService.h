@@ -21,14 +21,14 @@ typedef NS_OPTIONS(NSUInteger, SBSRelaunchActionOptions) {
 
 // MARK: - Facade
 
-@interface _SBSRelaunchAction : NSObject
+@interface CMCSBSRelaunchAction : NSObject
 + (instancetype)actionWithReason:(NSString *)reason options:(SBSRelaunchActionOptions)options targetURL:(nullable NSURL *)url;
 @end
 
-@interface _FBSSystemService : NSObject
+@interface CMCFBSSystemService : NSObject
 + (instancetype)sharedService;
 - (void)openApplication:(NSString *)app options:(NSDictionary *)options withResult:(void (^)(void))result;
-- (void)sendActions:(NSSet<_SBSRelaunchAction *> *)actions withResult:(nullable /*^block*/id)result;
+- (void)sendActions:(NSSet<CMCSBSRelaunchAction *> *)actions withResult:(nullable /*^block*/id)result;
 @end
 
 NS_ASSUME_NONNULL_END

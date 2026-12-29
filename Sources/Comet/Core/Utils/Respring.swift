@@ -10,12 +10,12 @@ import Foundation
 
 public struct Respring {
     public static func execute() {
-        let action = _SBSRelaunchAction(
+        let action = CMCSBSRelaunchAction(
             reason: "RestartRenderServer",
             options: .fadeToBlackTransition,
             targetURL: nil
         )
         
-        _FBSSystemService.shared().send([action], withResult: nil)
+        CMCFBSSystemService.shared().send([action], withResult: nil)
     }
 }
