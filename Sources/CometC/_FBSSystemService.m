@@ -10,7 +10,7 @@
 #include "FBSSystemService.h"
 
 #pragma clang diagnostic ignored "-Wincomplete-implementation"
-@implementation _SBSRelaunchAction
+@implementation CMCSBSRelaunchAction
 
 + (instancetype)actionWithReason:(NSString *)reason options:(SBSRelaunchActionOptions)options targetURL:(NSURL *)url {
     return [objc_getClass("SBSRelaunchAction") actionWithReason:reason options:options targetURL:url];
@@ -18,7 +18,7 @@
 
 @end
 
-@implementation _FBSSystemService
+@implementation CMCFBSSystemService
 
 + (instancetype)sharedService {
     return [objc_getClass("FBSSystemService") sharedService];
