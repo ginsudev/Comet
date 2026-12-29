@@ -60,7 +60,7 @@ Author/Maintainer Name [Ginsu]: Ginsu
 ```bash
 Depends: com.ginsu.comet
 ```
-Additionally, you can edit your Makefiles and changes settings like TARGET and specify different sdk versions. Note: Comet only supports iOS 14+.
+Additionally, you can edit your Makefiles and changes settings like TARGET and specify different sdk versions. Note: Comet only supports iOS 15+.
 ## How to use it?
 
 That's the simplest part, once you've got everything setup, you can start creating your SwiftUI views and modifying `RootView.swift` to your liking.

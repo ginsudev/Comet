@@ -5,5 +5,5 @@ Description: A SwiftUI Prefs Framework
 Maintainer: Ginsu
 Author: Ginsu
 Section: Tweaks
-Depends: firmware (>= 14.0)
+Depends: firmware (>= 15.0)
 Version: 1.0.0

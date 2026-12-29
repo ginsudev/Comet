@@ -66,7 +66,7 @@ let swiftFlags: [String] = libFlags + [
 
 let package = Package(
     name: "@@PROJECTNAME@@",
-    platforms: [.iOS("14.0")],
+    platforms: [.iOS("15.0")],
     products: [
         .library(
             name: "@@PROJECTNAME@@",
