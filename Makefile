@@ -1,7 +1,7 @@
 ROOTLESS ?= 0
 ARCHS = arm64 arm64e
 INSTALL_TARGET_PROCESSES = Preferences
-TARGET = iphone:clang:26.5:14.5
+TARGET = iphone:clang:26.5:15.0
 PACKAGE_VERSION = 2.0.1
 
 # Rootless / Rootful settings
