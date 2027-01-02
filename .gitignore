@@ -3,3 +3,4 @@
 xcuserdata/
 .theos/
 .swiftpm/
+.build
